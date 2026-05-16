@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Pages / Paper Stack -->
+    <group
+        android:translateX="28"
+        android:translateY="28">
+        <!-- Bottom shadow page -->
+        <path
+            android:fillColor="#D7CCC8"
+            android:pathData="M4,4 h48 v52 h-48 z" />
+        <!-- Main page -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,0 h48 v52 h-48 z" />
+
+        <!-- Symbolic Writing Lines -->
+        <path
+            android:strokeColor="#E0E0E0"
+            android:strokeWidth="1.5"
+            android:pathData="M8,12 h32 M8,22 h32 M8,32 h32 M8,42 h15" />
+    </group>
+
+    <!-- Fountain Pen -->
+    <group
+        android:translateX="65"
+        android:translateY="22"
+        android:rotation="25">
+        <!-- Pen Body -->
+        <path
+            android:fillColor="#4E2A0E"
+            android:pathData="M0,0 h7 v45 h-7 z" />
+        <!-- Golden Nib -->
+        <path
+            android:fillColor="#F57F17"
+            android:pathData="M0,45 L3.5,55 L7,45 Z" />
+        <!-- Golden Grip Detail -->
+        <path
+            android:fillColor="#F57F17"
+            android:pathData="M0,40 h7 v3 h-7 z" />
+        <!-- Golden Clip -->
+        <path
+            android:fillColor="#F57F17"
+            android:pathData="M7,5 v12 h-1.5 Z" />
+    </group>
+
+</vector>

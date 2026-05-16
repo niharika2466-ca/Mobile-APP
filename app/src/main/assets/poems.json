@@ -1,0 +1,739 @@
+{
+  "poets": [
+    {
+      "id": 1,
+      "name": "Kuvempu",
+      "years": "(1904 - 1994)",
+      "title": "Rashtrakavi",
+      "biography": "Kuvempu was the first Kannada writer to be awarded the Jnanpith Award. He is widely regarded as the greatest Kannada poet of the 20th century.",
+      "notableWorks": ["Sri Ramayana Darshanam", "Malegalalli Madumagalu", "Hoovina Doni"],
+      "imageFileName": "kuvempu",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kuvempu.jpg"
+    },
+    {
+      "id": 2,
+      "name": "D.R. Bendre",
+      "years": "(1896 - 1981)",
+      "title": "Varakavi",
+      "biography": "Dattatreya Ramachandra Bendre is known for his lyrical poetry and is a Jnanpith Award recipient.",
+      "notableWorks": ["Naaku Tanti", "Gari", "Aralu Maralu"],
+      "imageFileName": "bendre",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/D_R_Bendre.jpg"
+    },
+    {
+      "id": 3,
+      "name": "D.V. Gundappa",
+      "years": "(1887 - 1975)",
+      "title": "DVG",
+      "biography": "DVG was a prominent writer and philosopher, best known for the philosophical Mankuthimmana Kagga.",
+      "notableWorks": ["Mankuthimmana Kagga", "Sahitya Shakti"],
+      "imageFileName": "dvg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/D_V_Gundappa.jpg"
+    },
+    {
+      "id": 4,
+      "name": "G.S. Shivarudrappa",
+      "years": "(1926 - 2013)",
+      "title": "Rashtrakavi",
+      "biography": "A poet and critic who was honored as the third Rashtrakavi of Karnataka.",
+      "notableWorks": ["Saamanyara Sadiddu", "Deepada Hejje"],
+      "imageFileName": "shivarudrappa",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/G_S_Shivarudrappa.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Masti Venkatesha Iyengar",
+      "years": "(1891 - 1986)",
+      "title": "Masti",
+      "biography": "Masti was a prolific writer known as 'Kannadada Aasti' (The Property of Kannada).",
+      "notableWorks": ["Chikkaveera Rajendra", "Subbanna"],
+      "imageFileName": "masti",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Masti_Venkatesha_Iyengar.jpg"
+    },
+    {
+      "id": 6,
+      "name": "K.S. Nissar Ahmed",
+      "years": "(1936 - 2020)",
+      "title": "Nityotsava Kavi",
+      "biography": "Known for his most famous poem 'Nityotsava', he was a master of blending nature and emotion.",
+      "notableWorks": ["Nityotsava", "Manasu Gandhi Gandhi"],
+      "imageFileName": "nissar",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/K_S_Nissar_Ahmed.jpg"
+    },
+    {
+      "id": 7,
+      "name": "P.T. Narasimhachar",
+      "years": "(1905 - 1998)",
+      "title": "PuTiNa",
+      "biography": "A sensitive poet who brought a unique musicality to Kannada literature.",
+      "notableWorks": ["Hanathe", "Gokula Nirgamana"],
+      "imageFileName": "putina",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/P_T_Narasimhachar.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Chandrashekhara Kambara",
+      "years": "(1937 - Present)",
+      "title": "Jnanpith Awardee",
+      "biography": "A prominent poet, playwright and folklorist who won the Jnanpith Award in 2010.",
+      "notableWorks": ["Jokumaraswamy", "Siri Sampige"],
+      "imageFileName": "kambara",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Chandrashekhara_Kambara.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Gopalakrishna Adiga",
+      "years": "(1918 - 1992)",
+      "title": "Navya Poet",
+      "biography": "The pioneer of the Navya (Modern) movement in Kannada poetry.",
+      "notableWorks": ["Bhavataranga", "Samagra Kavya"],
+      "imageFileName": "adiga",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Gopalakrishna_Adiga.jpg"
+    },
+    {
+      "id": 10,
+      "name": "B.M. Srikantaiah",
+      "years": "(1884 - 1946)",
+      "title": "B.M. Shri",
+      "biography": "Known for modernizing Kannada literature through his 'English Geethagalu'.",
+      "notableWorks": ["English Geethagalu", "Ashwathaman"],
+      "imageFileName": "bmshri",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/B_M_S_Srikantaiah.jpg"
+    }
+  ],
+  "poems": [
+    {
+      "id": 1,
+      "title": "O Nanna Chetana",
+      "content": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ\nರೂಪರೂಪಗಳನು ದಾಟಿ, ನಾಮಕೋಟಿಗಳನು ಮೀಟಿ\nಎದೆಯ ಬಿರಿಯೆ ಭಾವದೀಪ ಹಚ್ಚಿ\nಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ\n\nಎಲ್ಲಿ ನಾಮರೂಪಗಳಿಲ್ಲವೋ\nಎಲ್ಲಿ ನಾಮಕೋಟಿಗಳಿಲ್ಲವೋ\nಅಲ್ಲಿಯೇ ನಿನ್ನದೀ ಮನೆಯಾಗಲಿ\nಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ",
+      "author": "Kuvempu",
+      "authorId": 1,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800",
+      "bhavartha": "A call for the soul to break free from the houses of religion, caste, and narrow identity to become universal.",
+      "wordMeanings": {"ಚೇತನ": "Soul", "ಅನಿಕೇತನ": "Unhoused/Limitless"}
+    },
+    {
+      "id": 2,
+      "title": "Hakki Haarutide",
+      "content": "ಹಕ್ಕಿ ಹಾರುತಿದೆ ನೋಡಿದಿರಾ?\nಇರುಳೂ ಹಗಲೂ ಹಾರುತ್ತಲಿದೆ\nಸೂರ್ಯಚಂದ್ರರ ಮೇಲೇರುತ್ತಲಿದೆ\nಕಾಲದ ಹಕ್ಕಿ ಹಾರುತ್ತಲಿದೆ\n\nಹಸಿರು ಬೆಟ್ಟಗಳ ಮೇಲೇರಿ\nತಂಪಿನ ಗಾಳಿಯ ಬೀಸುತಲಿ\nರೆಕ್ಕೆ ಬಿಚ್ಚಿ ನೆಗೆಯುತ್ತಲಿದೆ\nಕಾಲದ ಹಕ್ಕಿ ಹಾರುತ್ತಲಿದೆ",
+      "author": "D.R. Bendre",
+      "authorId": 2,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1444464666168-49d633b86747?auto=format&fit=crop&w=800",
+      "bhavartha": "A beautiful metaphor where Time is compared to a bird that flies relentlessly over empires and generations.",
+      "wordMeanings": {"ಹಕ್ಕಿ": "Bird", "ಕಾಲ": "Time"}
+    },
+    {
+      "id": 3,
+      "title": "Barisu Kannada Dindimava",
+      "content": "ಬಾರಿಸು ಕನ್ನಡ ಡಿಂಡಿಮವ\nಓ ಕರ್ನಾಟಕ ಹೃದಯ ಶಿವ\nಸತ್ತಂತಿಹರನು ಬಡಿದೆಬ್ಬಿಸು\nಕಚ್ಚಾಡುವರನು ಕೂಡಿಸು\n\nಕನ್ನಡ ತಾಯಿಯ ಮಡಿಲಲಿ ಜನಿಸಿ\nಕನ್ನಡ ನುಡಿಯನು ಹಾಡುತಲಿ\nಜಗತ್ತಿನೆಲ್ಲೆಡೆ ಹರಡಲಿ ನಾದ\nಬಾರಿಸು ಕನ್ನಡ ಡಿಂಡಿಮವ",
+      "author": "Kuvempu",
+      "authorId": 1,
+      "category": "Patriotism",
+      "imageUrl": "https://images.unsplash.com/photo-1532375811400-d7039ef6757d?auto=format&fit=crop&w=800",
+      "bhavartha": "A powerful song urging the people of Karnataka to wake up, unite, and celebrate their cultural heritage.",
+      "wordMeanings": {"ಡಿಂಡಿಮ": "Drum", "ಬಡಿದೆಬ್ಬಿಸು": "Awaken"}
+    },
+    {
+      "id": 4,
+      "title": "Kurudu Kanchana",
+      "content": "ಕುರುಡು ಕಾಂಚಾಣ ಕುಣಿಯುತ್ತಲಿತ್ತು\nಕಾಲಿಗೆ ಬಿದ್ದವರ ತುಳಿಯುತ್ತಲಿತ್ತು\nಬಡವರ ರಕ್ತವ ಹೀರುತ್ತಲಿತ್ತು\nಶ್ರೀಮಂತರ ಕೊಬ್ಬನು ಸಾಕುತಿತ್ತು\n\nನ್ಯಾಯದ ಕಣ್ಣನು ಕುರುಡು ಮಾಡಿತು\nಲೋಕದ ಶಾಂತಿಯ ಕಸಿದು ತಿನ್ನುತಿತು\nಮಾನವೀಯತೆಯ ಕೊಲ್ಲುತ್ತಲಿತ್ತು\nಕುರುಡು ಕಾಂಚಾಣ ಕುಣಿಯುತ್ತಲಿತ್ತು",
+      "author": "D.R. Bendre",
+      "authorId": 2,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1454165833767-027ffea9e78b?auto=format&fit=crop&w=800",
+      "bhavartha": "A critique of greed and the destructive power of money in society.",
+      "wordMeanings": {"ಕಾಂಚಾಣ": "Gold/Money", "ಕುರುಡು": "Blind"}
+    },
+    {
+      "id": 5,
+      "title": "Mankuthimmana Kagga",
+      "content": "ಬದುಕು ಜಟಕಾಬಂಡಿ, ವಿಧಿಯದರ ಸಾಹೇಬ\nಕುದುರೆ ನೀನ್, ಅವನು ಹೇಳಿದಂತೆ ಪಯಣಿಗರು\nಮದುವೆಗೋ ಮಸಣಕ್ಕೋ ಮಂಕುತ್ತಿಮ್ಮ\nಹೊದೆಯಲೇ ಬೇಕು ವಿಧಿಯೆಂಬ ಅರಿವೆಯನು\n\nಬಂದದ್ದೆಲ್ಲವೂ ಒಳಿತಿಗೇ ಎಂದು\nನಂಬಿಕೆಯ ಹಣತೆಯ ಹಚ್ಚುತಲಿರು\nನೆಮ್ಮದಿಯೇ ನಿನ್ನ ಜೀವನದ ಸಾರ\nಬದುಕು ಜಟಕಾಬಂಡಿ ಮಂಕುತ್ತಿಮ್ಮ",
+      "author": "D.V. Gundappa",
+      "authorId": 3,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800",
+      "bhavartha": "Philosophical insights about accepting life's journey as dictated by destiny.",
+      "wordMeanings": {"ವಿಧಿ": "Fate", "ಪಯಣಿಗ": "Traveler"}
+    },
+    {
+      "id": 6,
+      "title": "Jogada Siri Belakinalli",
+      "content": "ಜೋಗದ ಸಿರಿ ಬೆಳಕಿನಲ್ಲಿ\nತುಂಗೆಯ ತನಿ ನೀರೊಳಗೆ\nಸಹ್ಯಾದ್ರಿಯ ಸಿರಿಯೊಳಗೆ\nಕನ್ನಡದ ಕಂದ ನಾನು\n\nಮಲೆನಾಡಿನ ಹಸಿರಲಿ ಇಂದು\nಮಳೆಯ ಹನಿಯ ನಾದದಲಿ\nಪ್ರಕೃತಿಯ ಮಡಿಲಲಿ ಬೆಳೆದವ ನಾನು\nಜೋಗದ ಸಿರಿ ಬೆಳಕಿನಲ್ಲಿ",
+      "author": "K.S. Nissar Ahmed",
+      "authorId": 6,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800",
+      "bhavartha": "Celebrating the natural beauty of the Jog Falls and the Western Ghats.",
+      "wordMeanings": {"ಸಿರಿ": "Beauty/Wealth", "ತನಿ": "Cool/Pure"}
+    },
+    {
+      "id": 7,
+      "title": "Nityotsava",
+      "content": "ನಿತ್ಯೋತ್ಸವ ತಾಯಿ ನಿನಗೆ ನಿತ್ಯೋತ್ಸವ\nಜೋಗದ ಜಲಪಾತದ ನೃತ್ಯೋತ್ಸವ\nತುಂಗೆಯ ಅಲೆಯೊಳಗಿನ ಗೀತೋತ್ಸವ\nಕಾವೇರಿಯ ಮಡಿಲಲಿ ಹರಿತೋತ್ಸವ\n\nಕರುನಾಡಿನ ಮಣ್ಣಲಿ ಸಂಭ್ರಮವು\nಪ್ರತಿ ದಿನವೂ ನಿನಗೆ ಹಬ್ಬದವು\nಕನ್ನಡ ತಾಯಿಗೆ ಎಂದೆಂದೂ ಉತ್ಸವ\nನಿತ್ಯೋತ್ಸವ ತಾಯಿ ನಿನಗೆ ನಿತ್ಯೋತ್ಸವ",
+      "author": "K.S. Nissar Ahmed",
+      "authorId": 6,
+      "category": "Patriotism",
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800",
+      "bhavartha": "A song that sees Karnataka's landscapes as a continuous festival of nature.",
+      "wordMeanings": {"ನಿತ್ಯ": "Daily", "ಉತ್ಸವ": "Festival"}
+    },
+    {
+      "id": 8,
+      "title": "Karunaalu Baa Belake",
+      "content": "ಕರುಣಾಳು ಬಾ ಬೆಳಕೆ, ಮಸುಕಿದೀ ಮಬ್ಬಿನಲಿ\nಕೈ ಹಿಡಿದು ನಡೆಸೆನ್ನನು\nಹಾದಿ ತಪ್ಪದ ಹಾಗೆ ಕಣ್ಣಿನಲಿ ನೀನಿರು\nಮನದ ಭಯವ ನೀಗುತಲಿರು\n\nಬೆಳಕಿನ ಹಾದಿಯಲಿ ಬೆಳಕಾಗಿ ನೀನಿರು\nಜೀವನದ ದಾರಿಯಲಿ ಜೊತೆಯಾಗಿರು\nಸತ್ಯದ ದೀಪವು ಬೆಳಗಲಿ ಜೀವದಿ\nಕರುಣಾಳು ಬಾ ಬೆಳಕೆ",
+      "author": "B.M. Srikantaiah",
+      "authorId": 10,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1490730141103-6ac27d92394e?auto=format&fit=crop&w=800",
+      "bhavartha": "A prayer for spiritual enlightenment and divine guidance.",
+      "wordMeanings": {"ಬೆಳಕು": "Light", "ಮಬ್ಬು": "Darkness"}
+    },
+    {
+      "id": 9,
+      "title": "Shimoga Siri",
+      "content": "ಶಿವಮೊಗ್ಗದ ಸಿರಿಯು, ಕ್ರಾಂತಿಯ ಕಿಡಿಯು\nಹಸಿರ ಹಾದಿಯಲಿ ನೂರು ನೆನಪು\nಕುಪ್ಪಳಿಯ ಬೆಟ್ಟದಲಿ ಕವಿತೆಯ ಹನಿಗಳು\nನದಿಯ ನಾದದಲಿ ಕನ್ನಡದ ಕಂಪು\n\nಮಲೆನಾಡಿನ ಮಳೆಗೆ ಮನಸು ಸೋತಿದೆ\nಕಾಡಿನ ಮೌನದಿ ದೈವತ್ವದ ನೋಟ\nಸೌಂದರ್ಯದ ತವರೂರು ಈ ನಾಡು\nಶಿವಮೊಗ್ಗದ ಸಿರಿಯು",
+      "author": "Kuvempu",
+      "authorId": 1,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800",
+      "bhavartha": "An ode to the natural beauty and literary inspiration of the Shimoga region.",
+      "wordMeanings": {"ಹಸಿರು": "Greenery", "ಕಂಪು": "Fragrance"}
+    },
+    {
+      "id": 10,
+      "title": "Naaku Tanti",
+      "content": "ನಾಲಕ್ಕು ತಂತಿಗಳು ಎದೆಯ ಬಡಿತದಲಿ\nನೂರು ರಾಗಗಳು ಹೊರಹೊಮ್ಮಲಿ\nಭಾವದ ಬೆಂಕಿಯಲಿ ಬೆಂದ ಜೀವಕ್ಕೆ\nತಂಪಿನ ಮಳೆಯು ಸುರಿಯಲಿ ಸದಾ\n\nಸಂಗೀತದ ಸುಧೆಯು ಹರಿಯಲಿ ಮನದಿ\nಆತ್ಮದ ನಾದವು ಅನುರಣಿಸಲಿ\nಜೀವದ ತಂತಿಗಳು ಮಿಡಿಯುತಲಿವೆ ಇಂದು\nನಾಲಕ್ಕು ತಂತಿಗಳು",
+      "author": "D.R. Bendre",
+      "authorId": 2,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800",
+      "bhavartha": "Exploring the different dimensions of the human soul through the metaphor of strings.",
+      "wordMeanings": {"ತಂತಿ": "String", "ಸುಧೆ": "Nectar"}
+    },
+    {
+      "id": 11,
+      "title": "Beladingalu",
+      "content": "ಬೆಳದಿಂಗಳ ಬಾಳೆಲೆ ಹರಡಿದಂತೆ\nಮನದಂಗಳದಿ ತಂಪು ಸೂಸಿದಂತೆ\nಕತ್ತಲೆಯ ಹಾದಿಯಲಿ ಬೆಳ್ಳಿಯ ಹನಿಗಳು\nನಕ್ಷತ್ರದ ನಡುವೆ ಚಂದಿರನ ನಗುವು\n\nಶಾಂತಿಯ ಸಿರಿಯು ಲೋಕಕ್ಕೆ ನೀಡಿದೆ\nಹೊಸ ಕನಸುಗಳನು ಕಣ್ಣಿಗೆ ತಂದಿದೆ\nಪ್ರಕೃತಿಯ ಮೌನದಿ ಪ್ರೀತಿಯ ಮಾತು\nಬೆಳದಿಂಗಳ ಬಾಳೆಲೆ",
+      "author": "G.S. Shivarudrappa",
+      "authorId": 4,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1513628253939-010e64ac66cd?auto=format&fit=crop&w=800",
+      "bhavartha": "A serene description of moonlight spreading across the courtyard like a banana leaf.",
+      "wordMeanings": {"ಬೆಳದಿಂಗಳು": "Moonlight", "ಅಂಗಳ": "Courtyard"}
+    },
+    {
+      "id": 12,
+      "title": "Habbavilla",
+      "content": "ಹಬ್ಬವಿಲ್ಲ ಹಬ್ಬವಿಲ್ಲ ಇಂದು ನಮಗೆ\nನಗುತ ನಲಿಯುವ ಹಂಬಲವಿದೆಯೆ\nನಮ್ಮೊಳಗಿನ ನೋವಿನ ಮೌನವ ನೋಡು\nನಲುಗುವ ಜೀವದ ಕಣ್ಣೀರ ಕಾಣು\n\nಅಂತಃಕರಣದ ಹಸಿವು ನಮಗಿದೆ ಇಂದು\nಮಾನವೀಯತೆಯ ಹುಡುಕಾಟದಲಿ ನಾವು\nಬರಿ ಆಚರಣೆಯಲಿ ಏನಿದೆ ಗೆಳೆಯ\nಹಬ್ಬವಿಲ್ಲ ಹಬ್ಬವಿಲ್ಲ ಇಂದು",
+      "author": "P.T. Narasimhachar",
+      "authorId": 7,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=800",
+      "bhavartha": "Questioning the validity of external festivals when the soul is in mourning or in search of truth.",
+      "wordMeanings": {"ಹಬ್ಬ": "Festival", "ನಗು": "Smile"}
+    },
+    {
+      "id": 13,
+      "title": "Moodala Maneya",
+      "content": "ಮೂಡಲ ಮನೆಯ ಮುತ್ತಿನ ನೀರಿನ\nಎರಕವ ಹೊಯ್ದ ನುಣ್ಣನೆ ಹಾಲಿಗೆ\nಕೆಂಪು ಬಣ್ಣದ ಕುಂಕುಮವ ಹಚ್ಚಿ\nಸೂರ್ಯನು ಬಂದನು ನಗುತ ಮೆಲ್ಲಗೆ\n\nಜಗತ್ತಿನ ಕಣ್ಣನು ತೆರೆಸಿದನು ಇವನು\nಕತ್ತಲೆಯ ಕೋಟೆಯನು ಮುರಿದನು ಮೆಲ್ಲಗೆ\nಹೊಸ ಜೀವನದ ಆಸೆಯನು ತಂದನು\nಮೂಡಲ ಮನೆಯ ಮುತ್ತಿನ ನೀರಿನ",
+      "author": "D.R. Bendre",
+      "authorId": 2,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800",
+      "bhavartha": "A lyrical description of the sunrise and the dawn of a new day.",
+      "wordMeanings": {"ಮೂಡಣ": "East", "ಮುತ್ತು": "Pearl"}
+    },
+    {
+      "id": 14,
+      "title": "Kannada Enutide",
+      "content": "ಕನ್ನಡ ಎನುತ್ತಿರಲಿ ಕಿವಿಯಲಿ ಸದಾ\nನೆನಪು ಹಚ್ಚಿರಲಿ ಎದೆಯಲಿ ಮುದದ\nನುಡಿಯೇ ನಮಗೆ ತಾಯಿಯ ಮಡಿಲು\nಭಾಷೆಯೇ ನಮಗೆ ಬದುಕಿನ ಬೆಳಕು\n\nಕನ್ನಡದ ಕಂಪನ್ನು ಹರಡುತಲಿರೋಣ\nಕರುನಾಡಿನ ಸಂಸ್ಕೃತಿಯನು ಬೆಳೆಸೋಣ\nಒಗ್ಗಟ್ಟಿನ ದಾರಿಯಲಿ ನಡೆಯೋಣ ಸದಾ\nಕನ್ನಡ ಎನುತ್ತಿರಲಿ ಕಿವಿಯಲಿ",
+      "author": "Kuvempu",
+      "authorId": 1,
+      "category": "Patriotism",
+      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800",
+      "bhavartha": "Expressing deep love and respect for the Kannada language.",
+      "wordMeanings": {"ನುಡಿ": "Language", "ಮುದ": "Joy"}
+    },
+    {
+      "id": 15,
+      "title": "Anthahkarana",
+      "content": "ಅಂತಃಕರಣದ ಅಲೆಗಳು ಎದೆಯಲಿ\nಪ್ರೀತಿಯ ಸೆಲೆಯು ಉಕ್ಕಲಿ ಜೀವದಿ\nಜಾತಿ ಮದಗಳ ಕತ್ತಲೆ ಕಳೆಯಲಿ\nಒಗ್ಗಟ್ಟಿನ ಬೆಳಕು ಮೂಡಲಿ ಮೆಲ್ಲಗೆ\n\nಮಾನವೀಯತೆಯೇ ಮಂತ್ರವಾಗಲಿ ಸದಾ\nದ್ವೇಷದ ಬೆಂಕಿಯು ಆರಿ ಹೋಗಲಿ ಇಂದು\nಪ್ರೀತಿಯ ಹಾದಿಯಲಿ ಪಯಣಿಸೋಣ ನಾವು\nಅಂತಃಕರಣದ ಅಲೆಗಳು ಎದೆಯಲಿ",
+      "author": "G.S. Shivarudrappa",
+      "authorId": 4,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1499209974431-9dac3adaf471?auto=format&fit=crop&w=800",
+      "bhavartha": "A call for compassion and humanity to prevail over hatred and division.",
+      "wordMeanings": {"ಅಲೆ": "Wave", "ಒಗ್ಗಟ್ಟು": "Unity"}
+    },
+    {
+      "id": 16,
+      "title": "Jeevana",
+      "content": "ಜೀವನವೆಂಬುದು ಒಂದು ಸುಂದರ ಕನಸು\nಕನಸಿನ ಹಾದಿಯಲಿ ಹೂಗಳ ಹರಡು\nಮುಳ್ಳಿನ ಹಾದಿಗೆ ಹೆದರದೆ ನಡೆಯೋ\nಗುರಿಯನ್ನು ಮುಟ್ಟುವ ಛಲವನು ತಾಳೋ\n\nಗೆಲುವಿನ ನಗೆಯು ನಿನಗಾಗಿ ಕಾದಿದೆ ಇಂದು\nಆತ್ಮವಿಶ್ವಾಸದ ಕವಚವನು ತೊಡು ನೀನು\nಬದುಕಿನ ಬಂಡಿಯನು ಮುನ್ನಡೆಸು ಧೀರನಾಗಿ\nಜೀವನವೆಂಬುದು ಒಂದು ಸುಂದರ ಕನಸು",
+      "author": "D.V. Gundappa",
+      "authorId": 3,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800",
+      "bhavartha": "Encouraging a determined and hopeful approach to life's challenges.",
+      "wordMeanings": {"ಕನಸು": "Dream", "ಛಲ": "Determination"}
+    },
+    {
+      "id": 17,
+      "title": "Malegalalli",
+      "content": "ಮಲೆನಾಡ ಹಸಿರಿನಲಿ ಮೌನದ ಮಾತು\nಮಳೆಯ ಹನಿಗಳಲಿ ಪ್ರಕೃತಿಯ ಪ್ರೀತಿ\nದಟ್ಟ ಕಾಡಿನಲಿ ಹಕ್ಕಿಗಳ ಹಾಡು\nಝರಿಗಳ ನಾದದಲಿ ಲೋಕದ ಮರೆವು\n\nಸೌಂದರ್ಯದ ನಡುವೆ ಮೌನವು ಸೊಗಸು\nಮನವನು ತಣಿಸುವ ಹಸಿರಿನ ರಸದೌತಣ\nಕವಿಯ ಎದೆಯಲಿ ಭಾವದ ಚಿಗುರು\nಮಲೆನಾಡ ಹಸಿರಿನಲಿ ಮೌನದ ಮಾತು",
+      "author": "Kuvempu",
+      "authorId": 1,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800",
+      "bhavartha": "The serene and poetic silence found in the rainy forests of Malnad.",
+      "wordMeanings": {"ಮಳೆ": "Rain", "ಝರಿ": "Waterfall"}
+    },
+    {
+      "id": 18,
+      "title": "Thai",
+      "content": "ತಾಯಿಯ ಹರಸಿನಲಿ ಬದುಕಿನ ಬಲ\nಅವಳ ನಗುದಿನಲಿ ನೂರು ಬೆಳಕು\nತ್ಯಾಗದ ಮೂರ್ತಿ ಮಮತೆಯ ಕಡಲು\nಕರುಣೆಯ ಒರತೆಯು ಅವಳ ಒಡಲು\n\nದೇವರಿಗಿಂತಲೂ ಹಿರಿಯಳು ತಾಯಿ ನಮ್ಮ\nಪ್ರೀತಿಯ ಸಾಗರದಿ ನಾವೆಲ್ಲ ಮೀನಿನಂತೆ\nಅವಳ ಪಾದದಲಿ ಸ್ವರ್ಗದ ಸುಖವು\nತಾಯಿಯ ಹರಸಿನಲಿ ಬದುಕಿನ ಬಲ",
+      "author": "D.R. Bendre",
+      "authorId": 2,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1510154221590-ff63e90a136f?auto=format&fit=crop&w=800",
+      "bhavartha": "A tribute to the divine and sacrificial love of a mother.",
+      "wordMeanings": {"ಮಮತೆ": "Affection", "ಕಡಲು": "Ocean"}
+    },
+    {
+      "id": 19,
+      "title": "Shravana",
+      "content": "ಶ್ರಾವಣ ಬಂತು ಕಾಡಿಗೆ ನಾಡಿಗೆ\nಹಸಿರನು ತಂತು ಮನೆ ಮನೆಗೆ\nಭೂಮಿಯು ಮಿಂದಿದೆ ಮಳೆಯಲಿ ಇಂದು\nಪ್ರಕೃತಿಯು ನಗುತಿದೆ ಹೊಸತನ ತಂದು\n\nರೈತನ ಎದೆಯಲಿ ಆಸೆಯ ಚಿಗುರು\nಧಾನ್ಯದ ರಾಶಿಯು ಬೆಳೆಯಲಿ ಮೆಲ್ಲಗೆ\nಸಮೃದ್ಧಿಯ ಸಿರಿಯು ಹರಡಲಿ ಲೋಕದಿ\nಶ್ರಾವಣ ಬಂತು ಕಾಡಿಗೆ ನಾಡಿಗೆ",
+      "author": "D.R. Bendre",
+      "authorId": 2,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=800",
+      "bhavartha": "Welcoming the monsoon month of Shravana and the prosperity it brings.",
+      "wordMeanings": {"ಕಾಡು": "Forest", "ಚಿಗುರು": "Sprout"}
+    },
+    {
+      "id": 20,
+      "title": "Sneha",
+      "content": "ಸ್ನೇಹದ ಹಸ್ತವು ಚಾಚಿರಲಿ ಎಂದಿಗೂ\nನಂಬಿಕೆಯ ಹಾದಿ ಸಾಗಲಿ ಮುಂದಕ್ಕೂ\nಸ್ವಾರ್ಥದ ಗೋಡೆಯು ಕುಸಿಯಲಿ ಮಣ್ಣಲಿ\nಪ್ರೀತಿಯ ಸೌಧವು ನಿಲ್ಲಲಿ ಜೀವದಿ\n\nಜೊತೆಯಾಗಿ ನಡೆಯುವ ಸುಖವು ನಮಗಿರಲಿ\nಕಷ್ಟದ ಕಾಲದಿ ಜೊತೆಯಾಗಿ ನಿಲ್ಲೋಣ\nಸ್ನೇಹವೇ ಬದುಕಿನ ದೊಡ್ಡ ಆಸ್ತಿ\nಸ್ನೇಹದ ಹಸ್ತವು ಚಾಚಿರಲಿ ಎಂದಿಗೂ",
+      "author": "G.S. Shivarudrappa",
+      "authorId": 4,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=800",
+      "bhavartha": "Celebrating true friendship as a pillar of support and life's greatest asset.",
+      "wordMeanings": {"ಸ್ನೇಹ": "Friendship", "ಸೌಧ": "Mansion"}
+    },
+    {
+      "id": 21,
+      "title": "Bhavataranga",
+      "content": "ಭಾವದ ತರಂಗಗಳು ಮನದ ಕಡಲಲಿ\nಹೊಸ ರಾಗಗಳನು ತರುತಲಿವೆ ಬಾಳಲಿ\nಹಳೆಯ ನೆನಪುಗಳ ಕಸವು ಕಳೆಯಲಿ\nಹೊಸತು ಕಟ್ಟುವ ಛಲವು ಮೂಡಲಿ\n\nಅನುಭವದ ಸಾರವು ಕವಿತೆಯಾಗಲಿ ಇಂದು\nಜೀವನದ ಲಯವು ಸ್ವರವಾಗಲಿ ಮೆಲ್ಲಗೆ\nಚಿಂತನೆಯ ಬೆಳಕು ಹರಡಲಿ ಮನದಿ\nಭಾವದ ತರಂಗಗಳು ಮನದ ಕಡಲಲಿ",
+      "author": "Gopalakrishna Adiga",
+      "authorId": 9,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1471180625745-944903837c22?auto=format&fit=crop&w=800",
+      "bhavartha": "The waves of thought and emotion that shape human experience into poetry.",
+      "wordMeanings": {"ತರಂಗ": "Wave", "ಸಾರ": "Essence"}
+    },
+    {
+      "id": 22,
+      "title": "Bhoomigeetha",
+      "content": "ಭೂಮಿಯ ಗೀತವು ಮಣ್ಣಿನ ವಾಸನೆ\nಬೇರುಗಳ ಆಳದಲಿ ಬದುಕಿನ ತಪಸ್ಸು\nಉಳುವ ರೈತನ ಬೆವರಿನ ಹನಿಗಳಲಿ\nಸಮೃದ್ಧಿಯ ಕನಸಿನ ನಗುವು ನಂದನ\n\nತಾಯಿಯ ಮಡಿಲಲಿ ಸರ್ವವೂ ಸುಖವಂತೆ\nಪ್ರಕೃತಿಯ ಪೂಜೆಯೆ ಜೀವನದ ಸತ್ಯ\nಮಣ್ಣಿನ ಋಣವನು ತೀರಿಸೋಣ ನಾವು\nಭೂಮಿಯ ಗೀತವು ಮಣ್ಣಿನ ವಾಸನೆ",
+      "author": "Gopalakrishna Adiga",
+      "authorId": 9,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800",
+      "bhavartha": "A song dedicated to the earth, the provider of all life and sustenance.",
+      "wordMeanings": {"ವಾಸನೆ": "Smell", "ನಗು": "Smile"}
+    },
+    {
+      "id": 23,
+      "title": "Vardhamana",
+      "content": "ವರ್ಧಮಾನದ ಹಾದಿಯಲಿ ಬೆಳಕು\nಕಾಲದ ಗತಿಯಲಿ ಬದಲಾಗುವ ಕನಸು\nಸತ್ಯದ ಹುಡುಕಾಟ ನಿರಂತರ ಸಾಗಲಿ\nಸುಳ್ಳಿನ ಪರದೆಯು ಹರಿಯಲಿ ಮೆಲ್ಲಗೆ\n\nಜ್ಞಾನದ ಹಸಿವು ಉರಿಯಲಿ ಮನದಿ ಇಂದು\nಹೊಸ ದಿಗಂತದ ಕಡೆಗೆ ನಡೆಯೋಣ ನಾವು\nಬದಲಾವಣೆಯೇ ಬದುಕಿನ ನಿಯಮವಂತೆ\nವರ್ಧಮಾನದ ಹಾದಿಯಲಿ ಬೆಳಕು",
+      "author": "Gopalakrishna Adiga",
+      "authorId": 9,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=800",
+      "bhavartha": "Emphasizing growth, truth-seeking, and adapting to change as vital life goals.",
+      "wordMeanings": {"ಗತಿ": "Motion", "ಜ್ಞಾನ": "Knowledge"}
+    },
+    {
+      "id": 24,
+      "title": "Mohana Murali",
+      "content": "ಮೋಹನ ಮುರಳಿಯ ಗೀತವು ಕಿವಿಯಲಿ\nಹರಿವ ಯಮುನೆಯ ತಟದಲಿ ಸಂಜೆ\nಕೃಷ್ಣನ ನಾದದಲಿ ಗೋಪಿಯರ ಮರೆವು\nಭಕ್ತಿಯ ಪಾರವಶ ವೃಂದಾವನದಿ\n\nಪ್ರೇಮದ ದೀಪವು ಬೆಳಗಲಿ ಲೋಕದಿ ಇಂದು\nದಿವ್ಯ ನಾದವು ಮನವನು ಸೆಳೆಯಲಿ\nಪರಮಾತ್ಮನ ಮಿಲನವು ಸಿದ್ಧಿಸಲಿ ನಮಗೆ\nಮೋಹನ ಮುರಳಿಯ ಗೀತವು ಕಿವಿಯಲಿ",
+      "author": "Gopalakrishna Adiga",
+      "authorId": 9,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1518155317743-a8ff43ea6f5f?auto=format&fit=crop&w=800",
+      "bhavartha": "Capturing the divine and enchanting effect of Krishna's flute in the hearts of devotees.",
+      "wordMeanings": {"ಮುರಳಿ": "Flute", "ತಟ": "Bank"}
+    },
+    {
+      "id": 25,
+      "title": "Chinte",
+      "content": "ಚಿಂತೆಯ ಚಿತೆಯಲಿ ಜೀವವು ಬೆಂದಿದೆ\nನೆಮ್ಮದಿಯ ಹಕ್ಕಿಯು ಹಾರಿ ಹೋಗಿದೆ\nಆಸೆಯ ಬಲೆಯಲಿ ಸಿಲುಕಿದ ಮೀನು\nಬಿಡುಗಡೆಯ ಹಾದಿಯ ಕಾಣದೆ ತತ್ತರ\n\nಮೌನವೇ ಇಂದಿನ ಮದ್ದಾಗಲಿ ನಿನಗೆ ಗೆಳೆಯ\nಚಿಂತೆಯ ಮರೆತು ಹೊಸತು ನೋಡೋಣ ನಾವು\nನೆಮ್ಮದಿಯ ಹುಡುಕಾಟ ನಿನ್ನೊಳಗೆ ಮಾಡು\nಚಿಂತೆಯ ಚಿತೆಯಲಿ ಜೀವವು ಬೆಂದಿದೆ",
+      "author": "Gopalakrishna Adiga",
+      "authorId": 9,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1469571480357-0a8a01abc187?auto=format&fit=crop&w=800",
+      "bhavartha": "How worry burns the soul and the need to find liberation through inner peace.",
+      "wordMeanings": {"ಚೆತೆ": "Pyre", "ಮದ್ದು": "Medicine"}
+    },
+    {
+      "id": 26,
+      "title": "Jokumaraswamy",
+      "content": "ಜೋಕುಮಾರನ ಮೆರವಣಿಗೆಯ ಹಾದಿ\nಜನಪದ ಗೀತೆಯ ಸೊಗಸಿನ ನಾದ\nಮಣ್ಣಿನ ಮಕ್ಕಳ ಸಂಸ್ಕೃತಿಯ ಹಬ್ಬ\nಹಳ್ಳಿಯ ಬದುಕಿನ ಸರಳತೆಯ ಸಂಭ್ರಮ\n\nತಮಟೆಯ ಸದ್ದಿಗೆ ಕುಣಿಯುವ ಪಾದಗಳು\nಜಾನಪದ ಕಲೆಯು ಮರೆಯಾಗದಿರಲಿ ಎಂದೂ\nನಮ್ಮ ಸಿರಿಯು ಈ ಸಂಸ್ಕೃತಿಯಲ್ಲಿದೆ\nಜೋಕುಮಾರನ ಮೆರವಣಿಗೆಯ ಹಾದಿ",
+      "author": "Chandrashekhara Kambara",
+      "authorId": 8,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1514222709107-a180c68d72b4?auto=format&fit=crop&w=800",
+      "bhavartha": "Celebrating the folk traditions and cultural richness of rural Karnataka.",
+      "wordMeanings": {"ಮೆರವಣಿಗೆ": "Procession", "ಸಂಭ್ರಮ": "Celebration"}
+    },
+    {
+      "id": 27,
+      "title": "Siri Sampige",
+      "content": "ಸಿರಿ ಸಂಪಿಗೆಯ ಕಂಪಿನ ಗಂಧ\nಕಾಡಿನ ನಡುವೆ ಅರಳಿದ ಚೆಂದ\nಗಾಳಿಯ ಅಲೆಗೆ ಸುವಾಸನೆ ಬೀರಿ\nಮನವನು ಸೆಳೆಯುವ ಮಾಯಾ ಶಕ್ತಿ\n\nಪ್ರಕೃತಿಯ ಮಡಿಲಲಿ ಶಾಂತಿಯ ತಾಣವಿದು\nಹಳದಿ ಬಣ್ಣದ ಹೂವಿನ ನಗುವು ಸೊಗಸು\nಪರಿಮಳದ ಲೋಕದಿ ಮರೆವು ಎಲ್ಲಾ\nಸಿರಿ ಸಂಪಿಗೆಯ ಕಂಪಿನ ಗಂಧ",
+      "author": "Chandrashekhara Kambara",
+      "authorId": 8,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800",
+      "bhavartha": "Describing the exotic fragrance and beauty of the Sampige flower in the forest.",
+      "wordMeanings": {"ಕಂಪು": "Fragrance", "ತಾಣ": "Place"}
+    },
+    {
+      "id": 28,
+      "title": "Rishyashringa",
+      "content": "ಋಷ್ಯಶೃಂಗನ ತಪಸ್ಸಿನ ಹಾದಿ\nಬರದ ನಾಡಿಗೆ ಮಳೆಯನು ತಂದವ\nಪವಿತ್ರ ಮನದ ಪಾವನ ಮೂರ್ತಿ\nಕರುಣೆಯ ದೃಷ್ಟಿಯಲಿ ಲೋಕದ ಉದ್ಧಾರ\n\nಭಕ್ತಿಯ ಶಕ್ತಿಯೇ ಜೀವನದ ದಾರಿಯಾಗಲಿ\nಶ್ರದ್ಧೆಯ ಪಥದಿ ಸಾಗೋಣ ನಾವು ಸದಾ\nಪ್ರಕೃತಿಯ ವರವನು ಗೌರವಿಸೋಣ\nಋಷ್ಯಶೃಂಗನ ತಪಸ್ಸಿನ ಹಾದಿ",
+      "author": "Chandrashekhara Kambara",
+      "authorId": 8,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1499002238440-d2647394e524?auto=format&fit=crop&w=800",
+      "bhavartha": "Recalling the mythological figure who brought rain to a dry land through his purity.",
+      "wordMeanings": {"ಬರ": "Drought", "ಪಾವನ": "Holy"}
+    },
+    {
+      "id": 29,
+      "title": "Kaadu Kudure",
+      "content": "ಕಾಡು ಕುದುರೆಯ ವೇಗದ ಓಟ\nಕಟ್ಟಳೆ ಮೀರುವ ಸ್ವತಂತ್ರ ಪಾಠ\nದಟ್ಟ ಅಡವಿಯಲಿ ಯಾರಿಗೂ ಹೆದರದೆ\nಗಾಳಿಯ ವೇಗದಿ ಪಯಣವು ಸಾಗಲಿ\n\nಬಂಧನಗಳ ಕಡಿದು ಹಾರುವ ಹಂಬಲವಿದು\nಸಂಜೆಯ ಕೆಂಪಲಿ ಮರೆಯಾಗುವ ಜೀವ\nಮುಕ್ತವಾಗಿ ಬದುಕುವ ದಾರಿಯ ಅರಿಯೋ\nಕಾಡು ಕುದುರೆಯ ವೇಗದ ಓಟ",
+      "author": "Chandrashekhara Kambara",
+      "authorId": 8,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1464692805480-a69dfaffdb0e?auto=format&fit=crop&w=800",
+      "bhavartha": "A metaphor for the untamed and free spirit of the human soul.",
+      "wordMeanings": {"ಕುದುರೆ": "Horse", "ಕಟ್ಟಳೆ": "Rule"}
+    },
+    {
+      "id": 30,
+      "title": "Mao-Tse-Tung Themes",
+      "content": "ಕ್ರಾಂತಿಯ ಕಿಡಿಯು ಲೋಕದ ದಾರಿ\nಬದಲಾವಣೆ ಬಯಸುವ ಜನರ ಹಾದಿ\nಹೊಸತು ಹುಟ್ಟುವ ನೋವಿನ ನಡುವೆ\nಗೆಲುವಿನ ಕನಸಿನ ಬೆಳಕು ಮೂಡಲಿ\n\nಸಮಾನತೆಯೇ ಸಮಾಜದ ಉಸಿರಾಗಲಿ ಇಂದು\nಪೀಡಿತರ ದನಿಯು ಕೇಳಲಿ ಜಗತ್ತಿನೆಲ್ಲೆಡೆ\nಹಕ್ಕುಗಳ ಹೋರಾಟ ಸಾಗಲಿ ನಿರಂತರ\nಕ್ರಾಂತಿಯ ಕಿಡಿಯು ಲೋಕದ ದಾರಿ",
+      "author": "Chandrashekhara Kambara",
+      "authorId": 8,
+      "category": "Patriotism",
+      "imageUrl": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=800",
+      "bhavartha": "Reflecting on revolutionary changes and the struggle for equality and justice.",
+      "wordMeanings": {"ಕ್ರಾಂತಿ": "Revolution", "ಸಮಾನತೆ": "Equality"}
+    },
+    {
+      "id": 31,
+      "title": "Hanathe",
+      "content": "ಹಣತೆಯ ಹಚ್ಚೋಣ ಕತ್ತಲೆಯ ಕಳೆಯೋಣ\nಬೆಳಕಿನ ಹನಿಗಳಲಿ ಪ್ರೀತಿಯ ಹಂಚೋಣ\nಸಣ್ಣದಾದರೂ ಬೆಳಕು ದೊಡ್ಡದು ತಿಳಿಯೋ\nನಂಬಿಕೆಯ ಹಣತೆಯು ಮರೆಯಾಗದಿರಲಿ ಎಂದೂ\n\nಜ್ಞಾನದ ಜ್ಯೋತಿಯು ಬೆಳಗಲಿ ಮನೆಯೆಲ್ಲೆಡೆ\nಮಾನವೀಯತೆಯ ದಾರಿಯು ಪವಿತ್ರವಾಗಲಿ\nಜೀವನದ ದಾರಿಯಲಿ ಜೊತೆಯಾಗಿರೋಣ ನಾವು\nಹಣತೆಯ ಹಚ್ಚೋಣ ಕತ್ತಲೆಯ ಕಳೆಯೋಣ",
+      "author": "P.T. Narasimhachar",
+      "authorId": 7,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=800",
+      "bhavartha": "Dispelling darkness with the light of knowledge and kindness.",
+      "wordMeanings": {"ಹಣತೆ": "Small lamp", "ಕತ್ತಲೆ": "Darkness"}
+    },
+    {
+      "id": 32,
+      "title": "Gokula Nirgamana",
+      "content": "ಗೋಗುಲದ ಬಿಡುವಿನ ಸಂಜೆಯ ಹೊತ್ತು\nಕೃಷ್ಣನ ನಿರ್ಗಮನದ ಮೌನದ ತುತ್ತು\nಹರಿಯುವ ಯಮುನೆಯ ಕಣ್ಣೀರ ಹನಿಗಳು\nಹಸುಗಳ ದನಿಯಲಿ ನೋವಿನ ನಾದವಿದು\n\nಬೃಂದಾವನವೇ ಇಂದಿನ ಶೂನ್ಯವಂತೆ ಗೆಳೆಯ\nಪ್ರಿಯನ ಅಗಲಿಕೆಯ ವಿರಹದ ಬೇಗೆ\nದೈವತ್ವದ ಹಾದಿಯಲಿ ಎಲ್ಲವೂ ಮಾಯೆ\nಗೋಗುಲದ ಬಿಡುವಿನ ಸಂಜೆಯ ಹೊತ್ತು",
+      "author": "P.T. Narasimhachar",
+      "authorId": 7,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?auto=format&fit=crop&w=800",
+      "bhavartha": "The profound sorrow felt by the residents of Gokula when Krishna departs.",
+      "wordMeanings": {"ನಿರ್ಗಮನ": "Departure", "ಶೂನ್ಯ": "Emptiness"}
+    },
+    {
+      "id": 33,
+      "title": "Sharada Devi",
+      "content": "ಶಾರದಾ ದೇವಿಯ ಜ್ಞಾನದ ವರವು ಬೇಕು\nಕವಿಗಳ ನಾಲಗೆಯಲಿ ನರ್ತನವ ಗೈಯು ನೀ\nಬಿಳಿಯ ವಸ್ತ್ರದ ಪವಿತ್ರ ರೂಪವಿದು\nಸಂಗೀತ ಸಾಹಿತ್ಯದ ಸಿರಿಯ ಪೀಠವಿದು\n\nಕಲಿಕೆಯ ಹಾದಿಗೆ ಬೆಳಕಾಗಿ ನೀನಿರು ತಾಯಿ\nಅಜ್ಞಾನದ ಕತ್ತಲೆಯ ಕಳೆಯು ಮೆಲ್ಲಗೆ\nಬುದ್ಧಿಯ ಶಕ್ತಿಯನು ನೀಡು ನಮಗೆ ಸದಾ\nಶಾರದಾ ದೇವಿಯ ಜ್ಞಾನದ ವರವು",
+      "author": "P.T. Narasimhachar",
+      "authorId": 7,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1519074063912-ad25b52b68a7?auto=format&fit=crop&w=800",
+      "bhavartha": "A prayer seeking the blessings of the Goddess of Wisdom for creative expression.",
+      "wordMeanings": {"ನರ್ತನ": "Dance", "ಪವಿತ್ರ": "Holy"}
+    },
+    {
+      "id": 34,
+      "title": "Vasanta Banta",
+      "content": "ವಸಂತ ಬಂದನು ಪ್ರಕೃತಿಯ ಕಡೆಗೆ ಮೆಲ್ಲಗೆ\nಹೂಗಳ ನಗುವು ಈ ಲೋಕದ ಎದೆಗೆ ತಂಪು\nಚಿಗುರುತಲಿದೆ ಹಸಿರು ಎಲೆಗಳಲಿ ಇಂದು\nಹಾಡುತಲಿದೆ ಹಕ್ಕಿ ಹೊಸತನ ತಂದು ಲೋಕದಿ\n\nಸೌಂದರ್ಯದ ಹಬ್ಬವು ಆರಂಭವಾಗಲಿ ಈಗ\nಗಾಳಿಯ ವೇಗದಿ ಪಯಣವು ಸಾಗಲಿ ಸುಖದಿ\nಜೀವನವು ಬಣ್ಣಗಳ ಓಕುಳಿಯಾಗಲಿ ನಮಗೆ\nವಸಂತ ಬಂದನು ಪ್ರಕೃತಿಯ ಕಡೆಗೆ",
+      "author": "P.T. Narasimhachar",
+      "authorId": 7,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1495231916356-a86217efa7d2?auto=format&fit=crop&w=800",
+      "bhavartha": "Welcoming the renewal and joy brought by the spring season.",
+      "wordMeanings": {"ವಸಂತ": "Spring", "ನಗು": "Smile"}
+    },
+    {
+      "id": 35,
+      "title": "Manasu Gandhi Gandhi",
+      "content": "ಮನಸು ಗಾಂಧಿಯಾಗಲಿ ಅಹಿಂಸೆಯ ದಾರಿಯಲಿ\nಸತ್ಯದ ನಡಗೆಯು ಬದುಕಿನ ಸಾರವಾಗಲಿ\nಶಾಂತಿಯ ಮಂತ್ರವು ಕಿವಿಯಲಿ ಸದಾ ಕೇಳಲಿ\nದ್ವೇಷದ ಬೆಂಕಿಯು ಆರಿ ಹೋಗಲಿ ಈ ನಾಡಲಿ\n\nಪ್ರೀತಿಯ ಬೆಳಕು ಮೂಡಲಿ ಮೆಲ್ಲಗೆ ಎಲ್ಲೆಡೆ\nಮಾನವೀಯತೆಯೇ ನಮ್ಮ ಧರ್ಮವಾಗಲಿ ಇಂದು\nಸರಳತೆಯ ಬದುಕಿನಲಿ ಸುಖವನು ಕಾಣೋಣ\nಮನಸು ಗಾಂಧಿಯಾಗಲಿ ಅಹಿಂಸೆಯ ದಾರಿಯಲಿ",
+      "author": "K.S. Nissar Ahmed",
+      "authorId": 6,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1528605248644-14dd04cb113d?auto=format&fit=crop&w=800",
+      "bhavartha": "Urging the adoption of peace, truth, and simplicity as guided by Mahatma Gandhi.",
+      "wordMeanings": {"ಅಹಿಂಸೆ": "Non-violence", "ದ್ವೇಷ": "Hatred"}
+    },
+    {
+      "id": 36,
+      "title": "Kurigalu Saar Kurigalu",
+      "content": "ಕುರಿಗಳು ಸಾರ್ ಕುರಿಗಳು ನಾವು ಜಗದಿ\nಹೇಳಿದಂತೆ ಕೇಳುವ ಅಂಧಾಭಿಮಾನಿಗಳು\nದಾರಿ ತೋರಿಸುವವನ ಹಿಂದೆ ಸಾಗುವರು ಸದಾ\nಯೋಚನೆ ಮಾಡದೆ ಗುಂಡಿಗೆ ಬೀಳುವರು ಮೆಲ್ಲಗೆ\n\nನಮ್ಮೊಳಗಿನ ವಿಚಾರವ ಮರೆತವರು ನಾವು\nಬರಿ ಅನುಕರಣೆಯಲಿ ಜೀವನ ಕಳೆವವರು\nಸ್ವತಂತ್ರ ಯೋಚನೆಯೇ ಇಲ್ಲದ ಮಂದಿ ನಾವು\nಕುರಿಗಳು ಸಾರ್ ಕುರಿಗಳು ನಾವು ಜಗದಿ",
+      "author": "K.S. Nissar Ahmed",
+      "authorId": 6,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1484557985045-edf25e08da73?auto=format&fit=crop&w=800",
+      "bhavartha": "A satirical piece criticizing the lack of original thought and the tendency to follow blindly.",
+      "wordMeanings": {"ಕುರಿ": "Sheep", "ಅಂಧಾಭಿಮಾನ": "Blind following"}
+    },
+    {
+      "id": 37,
+      "title": "Raman Satta Suddi",
+      "content": "ರಾಮನ್ ಸತ್ತ ಸುದ್ಧಿಯು ಲೋಕದ ನೋವು ಇಂದು\nವಿಜ್ಞಾನದ ಬೆಳಕು ಆರಿ ಹೋದಂತೆ ಭಾಸ\nದೇಶದ ಕೀರ್ತಿಯ ಎತ್ತರಕ್ಕೆ ಏರಿಸಿದವ ಇವನು\nಸಂಶೋಧನೆಯ ಹಾದಿಯಲಿ ಹಾದಿ ದೀಪವಾಗಿದ್ದ\n\nಜ್ಞಾನದ ಸಿರಿಯು ಎಂದಿಗೂ ಅಮರವಾಗಲಿ ಜಗದಿ\nವಿಜ್ಞಾನಿಯ ಸಾಧನೆಯು ನಮಗೆ ಪ್ರೇರಣೆಯಾಗಲಿ\nಭಾರತದ ಮಣ್ಣಿನ ಹೆಮ್ಮೆಯ ಪುತ್ರನಿಗೆ ನಮನ\nರಾಮನ್ ಸತ್ತ ಸುದ್ಧಿಯು ಲೋಕದ ನೋವು ಇಂದು",
+      "author": "K.S. Nissar Ahmed",
+      "authorId": 6,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800",
+      "bhavartha": "A tribute to the scientist C.V. Raman, mourning his loss while celebrating his legacy.",
+      "wordMeanings": {"ಸುದ್ಧಿ": "News", "ಅಮರ": "Immortal"}
+    },
+    {
+      "id": 38,
+      "title": "Kelavu Sanna Kathegalu Intro",
+      "content": "ಕೆಲವು ಸಣ್ಣ ಕಥೆಗಳು ಬದುಕಿನ ಕನ್ನಡಿಯಂತೆ\nಸರಳ ಮಾತುಗಳಲಿ ಆಳವಾದ ಸತ್ಯ ಅಡಗಿದೆ\nಮಾನವ ಸಂಬಂಧದ ಮರ್ಮವ ತಿಳಿಸುವ ದಾರಿ\nನೋವು ನಲಿವುಗಳ ಸಾರವ ಹಂಚುವ ಪವಿತ್ರ ಕೆಲಸ\n\nಕಥೆಗಳ ಮೂಲಕ ಬದುಕು ಸುಂದರವಾಗಲಿ ನಮಗೆ\nಸಮಾಜದ ಸ್ಥಿತಿಗತಿಯನು ಚಿತ್ರಿಸುವ ಸಾಹಿತ್ಯವಿದು\nಅನುಭವದ ಲೋಕದಿ ಹೊಸ ದಾರಿಯ ತೋರಿಸಲಿ\nಕೆಲವು ಸಣ್ಣ ಕಥೆಗಳು ಬದುಕಿನ ಕನ್ನಡಿಯಂತೆ",
+      "author": "Masti Venkatesha Iyengar",
+      "authorId": 5,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800",
+      "bhavartha": "How simple short stories can reveal profound life truths and human connections.",
+      "wordMeanings": {"ಕಥೆ": "Story", "ಕನ್ನಡಿ": "Mirror"}
+    },
+    {
+      "id": 39,
+      "title": "Subbanna Themes",
+      "content": "ಸುಬ್ಬಣ್ಣನ ಬದುಕು ಸಂಗೀತದ ತಪಸ್ಸಿನ ಹಾದಿ\nಕಲೆಗಾಗಿ ಮೀಸಲಾದ ಪವಿತ್ರ ಜೀವವಿದು ಲೋಕದಿ\nಸಾರ್ಥಕತೆಯ ಹುಡುಕಾಟ ಸ್ವರಗಳಲಿ ಮಾಡಿದೆ\nಲೋಕದ ಆಸೆಯ ತೊರೆದ ವಿರಾಗಿಯ ಕಥೆಯಿದು\n\nಸಂಗೀತವೇ ಅವನ ಜೀವನದ ದಾರಿಯಾಗಿತ್ತು ಸದಾ\nನಾದದಲಿ ದೈವತ್ವವ ಕಂಡ ಮಹಾನುಭಾವ ಇವನು\nಕಲೆಯ ಶಕ್ತಿಯನು ಜಗತ್ತಿಗೆ ಸಾರಿದ ಧೀಮಂತ\nಸುಬ್ಬಣ್ಣನ ಬದುಕು ಸಂಗೀತದ ತಪಸ್ಸಿನ ಹಾದಿ",
+      "author": "Masti Venkatesha Iyengar",
+      "authorId": 5,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800",
+      "bhavartha": "The spiritual and artistic journey of a man dedicated entirely to music.",
+      "wordMeanings": {"ಸಂಗೀತ": "Music", "ವಿರಾಗಿ": "Ascetic"}
+    },
+    {
+      "id": 40,
+      "title": "Chikkaveera Rajendra Themes",
+      "content": "ಇತಿಹಾಸದ ಪುಟಗಳಲಿ ಅಧಿಕಾರದ ದಾಹವಿದು\nಕೊನೆಯ ಅರಸನ ನೋವಿನ ಕಥನವಿದು ನಾಡಲಿ\nಕಳೆದು ಹೋದ ಸಿರಿಯ ನೆನಪುಗಳಲಿ ನಲುಗುತ\nಸೋಲಿನ ಕಹಿವು ಬದುಕಿನ ಪಾಠವಾಗಲಿ ನಮಗೆ\n\nಕಾಲದ ಗತಿಯಲಿ ಎಲ್ಲವೂ ಶೂನ್ಯವಾಗುವುದು ಸತ್ಯ\nಅಹಂಕಾರದ ಪತನವು ಅನಿವಾರ್ಯವೆಂಬ ಪಾಠವಿದು\nನಾಡಿನ ಇತಿಹಾಸದ ಒಂದು ಕರಾಳ ಪುಟವಿದು\nಇತಿಹಾಸದ ಪುಟಗಳಲಿ ಅಧಿಕಾರದ ದಾಹವಿದು",
+      "author": "Masti Venkatesha Iyengar",
+      "authorId": 5,
+      "category": "Patriotism",
+      "imageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800",
+      "bhavartha": "Reflecting on the fall of the Coorg kingdom and the vanity of power.",
+      "wordMeanings": {"ಅರಸ": "King", "ದಾಹ": "Thirst"}
+    },
+    {
+      "id": 41,
+      "title": "Sahitya Seve",
+      "content": "ಸಾಹಿತ್ಯ ಸೇವೆಯೇ ಜೀವನದ ಸಂಭ್ರಮ ನಮಗೆ\nಅಕ್ಷರದ ನಾದದಲಿ ಲೋಕದ ಉದ್ಧಾರ ಮಾಡೋಣ\nಜ್ಞಾನದ ಜ್ಯೋತಿಯು ಹರಡಲಿ ನಾಡಿನೆಲ್ಲೆಡೆ\nಕನ್ನಡ ತಾಯಿಗೆ ಸೇವೆಯ ಸಲ್ಲಿಸೋಣ ಬನ್ನಿ\n\nಬರವಣಿಗೆಯ ಹಾದಿಯು ಪವಿತ್ರವಾಗಲಿ ಎಂದೂ\nಹೊಸ ಕವಿಗಳಿಗೆ ಪ್ರೇರಣೆಯಾಗಲಿ ನಮ್ಮ ಕೆಲಸ\nಸಂಸ್ಕೃತಿಯನು ಬೆಳೆಸುವ ಕಾಯಕ ನಮಗಿರಲಿ\nಸಾಹಿತ್ಯ ಸೇವೆಯೇ ಜೀವನದ ಸಂಭ್ರಮ ನಮಗೆ",
+      "author": "Masti Venkatesha Iyengar",
+      "authorId": 5,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800",
+      "bhavartha": "Devoting one's life to the enrichment of literature and language.",
+      "wordMeanings": {"ಸಾಹಿತ್ಯ": "Literature", "ಜ್ಯೋತಿ": "Flame"}
+    },
+    {
+      "id": 42,
+      "title": "Navaratri Celebrations",
+      "content": "ನವರಾತ್ರಿಯ ಸಂಭ್ರಮ ನಾಡಿನ ಹಬ್ಬವಿದು\nಮೈಸೂರಿನ ಬೀದಿಯಲಿ ಸಿರಿಯ ಮೆರವಣಿಗೆಯ ನೋಟ\nತಾಯಿಯ ರೂಪದ ಭಕ್ತಿಯ ಶಕ್ತಿಯೇ ನಮಗೆ\nಒಂಭತ್ತು ದಿನಗಳ ಸಂಭ್ರಮ ಲೋಕದಿ ಹರಡಲಿ\n\nಸಂಸ್ಕೃತಿಯ ಸಿರಿಯು ನಮ್ಮ ಹೆಮ್ಮೆಯಾಗಲಿ ಇಂದು\nಐತಿಹಾಸಿಕ ಪರಂಪರೆಯನು ಕಾಪಾಡೋಣ ನಾವು\nನಾಡಿನ ಕಲೆಯು ಬೆಳಗಲಿ ದೀಪದ ಸಿರಿಯಂತೆ\nನವರಾತ್ರಿಯ ಸಂಭ್ರಮ ನಾಡಿನ ಹಬ್ಬವಿದು",
+      "author": "Masti Venkatesha Iyengar",
+      "authorId": 5,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1561488132-d776d3f7453d?auto=format&fit=crop&w=800",
+      "bhavartha": "Capturing the cultural and religious grandeur of the Navaratri festival in Mysore.",
+      "wordMeanings": {"ಹಬ್ಬ": "Festival", "ಹೆಮ್ಮೆ": "Pride"}
+    },
+    {
+      "id": 43,
+      "title": "Saamanyara Sadiddu",
+      "content": "ಸಾಮಾನ್ಯರ ದನಿಯು ಕೇಳಲಿ ಲೋಕದಿ ಇಂದು\nಕಡು ಬಡವರ ನೋವು ಅರಿಯಲಿ ಶ್ರೀಮಂತ ಮಂದಿ\nಮಹಲಿನಲ್ಲಿ ನಿದ್ದೆ ಮಾಡುವವರೇ ಎಚ್ಚರವಾಗಿರಿ\nಹಸಿವಿನ ಬೆಂಕಿಯು ಕ್ರಾಂತಿಯಾಗುವ ಮುನ್ನ ತಿಳಿಯಿರಿ\n\nಸಮಾನತೆಯ ಬೆಳಕು ಮೂಡಲಿ ಎಂದಿಗೂ ಸಮಾಜದಿ\nಹಕ್ಕುಗಳ ರಕ್ಷಣೆಗಾಗಿ ಹೋರಾಡೋಣ ನಾವು ಎಲ್ಲೂ\nನ್ಯಾಯದ ಹಾದಿಯಲಿ ಪಯಣಿಸಲಿ ಈ ದೇಶವು\nಸಾಮಾನ್ಯರ ದನಿಯು ಕೇಳಲಿ ಲೋಕದಿ ಇಂದು",
+      "author": "G.S. Shivarudrappa",
+      "authorId": 4,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800",
+      "bhavartha": "A social call to recognize the voice and suffering of the common man.",
+      "wordMeanings": {"ಸಾಮಾನ್ಯ": "Common man", "ಹಸಿವು": "Hunger"}
+    },
+    {
+      "id": 44,
+      "title": "Triveni Sangama",
+      "content": "ಮೂರು ನದಿಗಳ ಸಂಗಮದ ತಾಣವಿದು ಪವಿತ್ರ\nಭಕ್ತಿಯ ಪಾವನ ಪುಣ್ಯದ ಹಾದಿ ನಮಗೆ ಮೆಲ್ಲಗೆ\nಗಂಗೆ ಯಮುನೆ ಸರಸ್ವತಿಯ ಮಿಲನದ ಚೆಂದ\nಮನದ ಕಲ್ಮಶವು ಕಳೆಯಲಿ ಮಿಂದರೆ ಈ ಅಲೆಗಳಲಿ\n\nಶಾಂತಿಯ ಸಿರಿಯು ಉಕ್ಕಲಿ ಜೀವದಿ ಎಂದೆಂದೂ\nದಿವ್ಯ ಜಲವು ಬದುಕಿಗೆ ಹೊಸತನವನು ನೀಡಲಿ\nಸಂಸ್ಕೃತಿಯ ಪವಿತ್ರತೆಯನು ಗೌರವಿಸೋಣ ನಾವು\nಮೂರು ನದಿಗಳ ಸಂಗಮದ ತಾಣವಿದು ಪವಿತ್ರ",
+      "author": "G.S. Shivarudrappa",
+      "authorId": 4,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1545620005-728b17a10271?auto=format&fit=crop&w=800",
+      "bhavartha": "Reflecting on the spiritual purity of the meeting of three holy rivers.",
+      "wordMeanings": {"ಸಂಗಮ": "Confluence", "ಪುಣ್ಯ": "Holy merit"}
+    },
+    {
+      "id": 45,
+      "title": "Kannada Thayi",
+      "content": "ಕನ್ನಡ ತಾಯಿಯ ಮಡಿಲಲಿ ಜನನವೇ ಸಾರ್ಥಕ\nತಾಯಿಯ ನುಡಿಯು ಬದುಕಿನ ಶಕ್ತಿಯಾಗಿದೆ ನಮಗೆ\nಕರುನಾಡು ನಮಗೆ ಸ್ವರ್ಗದ ಸೀಮೆಯಂತೆ ಭಾಸ\nಬಾಷೆಯೇ ನಮಗೆ ಬದುಕಿನ ಜ್ಯೋತಿಯು ಎಂದಿಗೂ\n\nಅಭಿಮಾನದ ಜ್ಯೋತಿಯು ಬೆಳಗಲಿ ಸದಾ ಕಾಲದಿ\nಕನ್ನಡ ಮಣ್ಣಿನ ಋಣವನು ತೀರಿಸೋಣ ನಾವು ಸದಾ\nಹೆಮ್ಮೆಯ ನಾಡಿನ ಸೇವೆಯ ಸಲ್ಲಿಸೋಣ ಬನ್ನಿ\nಕನ್ನಡ ತಾಯಿಯ ಮಡಿಲಲಿ ಜನನವೇ ಸಾರ್ಥಕ",
+      "author": "B.M. Srikantaiah",
+      "authorId": 10,
+      "category": "Patriotism",
+      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800",
+      "bhavartha": "A patriotic expression of gratitude to the land of Karnataka and the Kannada language.",
+      "wordMeanings": {"ಸೀಮೆ": "Land", "ಜ್ಯೋತಿ": "Flame"}
+    },
+    {
+      "id": 46,
+      "title": "Ashwathaman Themes",
+      "content": "ಅಶ್ವತ್ಥಾಮನ ಅಳಿಯದ ನೋವಿನ ಕಥೆಯಿದು ಶೂನ್ಯ\nಶಾಪದ ಭಾರದಿ ಅಲೆದಾಡುವ ಜೀವವಿದು ಲೋಕದಿ\nತಪ್ಪಿನ ಅರಿವು ಮೌನದ ಶೂನ್ಯದಿ ಅಡಗಿದೆ ಮೆಲ್ಲಗೆ\nಸೋಲಿನಲ್ಲಿ ಕಂಡ ಬದುಕಿನ ಮರ್ಮವಿದು ಗೆಳೆಯ\n\nಧರ್ಮದ ಹಾದಿಯಲಿ ನಡೆದ ಹೋರಾಟವಿದು ಪವಿತ್ರ\nಕರ್ಮದ ಫಲವನು ಅನುಭವಿಸುತಲಿರುವ ಅಮರ ಇವನು\nಕಾಲದ ಗತಿಯಲಿ ನೋವಿನ ನಾದವಿದು ಎಂದೂ\nಅಶ್ವತ್ಥಾಮನ ಅಳಿಯದ ನೋವಿನ ಕಥೆಯಿದು ಶೂನ್ಯ",
+      "author": "B.M. Srikantaiah",
+      "authorId": 10,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800",
+      "bhavartha": "Exploring the eternal penance and suffering of the mythological character Ashwathaman.",
+      "wordMeanings": {"ಶಾಪ": "Curse", "ಧರ್ಮ": "Duty"}
+    },
+    {
+      "id": 47,
+      "title": "English Geethagalu Intro",
+      "content": "ಹೊಸ ನುಡಿ ಹೊಸ ಗೀತೆ ಹೊಸತನದ ಹಾದಿಯಿದು\nಇಂಗ್ಲೀಷಿನಿಂದ ಬಂದ ಕನ್ನಡದ ಸಸಿಯಿದು ಅಂದ\nಬೆಳೆದು ದೊಡ್ಡದಾಗಿ ನೆರಳನು ಕೊಟ್ಟಿದೆ ನಮಗೆ\nಆಧುನಿಕ ಸಾಹಿತ್ಯದ ತಳಹದಿಯ ಹಾಕಿದ ಕ್ಷಣವಿದು\n\nಹೊಸ ಕವಿತೆಯ ಹೂವು ಅರಳಿದ ಕ್ಷಣ ಸೊಗಸು\nಕನ್ನಡದ ಕಂಪಿಗೆ ಹೊಸ ಬಣ್ಣವನು ನೀಡಿದವ ಬಿ. ಎಂ. ಶ್ರೀ\nಭಾಷೆಯ ಬೆಳವಣಿಗೆಯಲಿ ಹೊಸ ಕ್ರಾಂತಿಯಿದು\nಹೊಸ ನುಡಿ ಹೊಸ ಗೀತೆ ಹೊಸತನದ ಹಾದಿಯಿದು",
+      "author": "B.M. Srikantaiah",
+      "authorId": 10,
+      "category": "Classic",
+      "imageUrl": "https://images.unsplash.com/photo-1474932430478-3a7fb9067bd0?auto=format&fit=crop&w=800",
+      "bhavartha": "The historical moment when English poetry styles were introduced to Kannada literature.",
+      "wordMeanings": {"ಸಸಿ": "Sapling", "ತಳಹದಿ": "Foundation"}
+    },
+    {
+      "id": 48,
+      "title": "Kaanike Offering",
+      "content": "ನನ್ನೀ ಕವಿತೆಯ ಕಾಣಿಕೆಯು ನಿನಗೆ ಸಮರ್ಪಣೆ\nಕನ್ನಡ ತಾಯಿಯ ಪಾದಕ್ಕೆ ಅರ್ಪಣೆ ಮಾಡಿದೆ ಜೀವ\nಪ್ರೀತಿಯ ಸಣ್ಣ ಹನಿಗಳಲಿ ಇಂದು ಭಕ್ತಿಯ ನಮನ\nಭಕ್ತಿಯ ಸೇವೆಯ ಸಲ್ಲಿಸುವೆ ನಿನಗೆ ಎಂದೆಂದೂ\n\nಅಭಿಮಾನದ ಹಾಡು ನಿನ್ನ ಪದತಲಕೆ ಅರ್ಪಿಸಲಿ\nಹೃದಯದ ನಾದವು ನಿನಗಾಗಿ ಮಿಡಿಯಲಿ ನಿರಂತರ\nಕವಿತೆಯ ಹೂವುಗಳು ನಿನ್ನ ಮುಡಿಗೇರಲಿ ಸದಾ\nನನ್ನೀ ಕವಿತೆಯ ಕಾಣಿಕೆಯು ನಿನಗೆ ಸಮರ್ಪಣೆ",
+      "author": "B.M. Srikantaiah",
+      "authorId": 10,
+      "category": "Patriotism",
+      "imageUrl": "https://images.unsplash.com/photo-1490730141103-6ac27d92394e?auto=format&fit=crop&w=800",
+      "bhavartha": "Offering the works of poetry as a tribute to the mother language.",
+      "wordMeanings": {"ಕಾಣಿಕೆ": "Offering", "ಪದತಲ": "Feet"}
+    },
+    {
+      "id": 49,
+      "title": "Kagga - The Soul",
+      "content": "ಆತ್ಮದ ಅನ್ವೇಷಣೆ ನಿನ್ನೊಳಗೆ ಕಾಣೋ ಧೀರ\nಹೊರಗಿನ ಲೋಕವು ಮಾಯೆಯ ಜಾಲವಿದು ಗೆಳೆಯ\nಶಾಂತಿಯ ಸೆಲೆಯು ಹರಿಯಲಿ ಮೆಲ್ಲಗೆ ನಿನ್ನ ಜೀವದಿ\nಧ್ಯಾನದ ಹಾದಿಯಲಿ ದೇವನು ಸಿಗುವನು ನಿನಗೆ\n\nನಿನ್ನೊಳಗೆ ನಿನಗಿರು ನೆಮ್ಮದಿಯ ತಾಣವ ಹುಡುಕು\nಕತ್ತಲೆಯ ಮರೆತು ಬೆಳಕಿನ ಕಡೆಗೆ ನೋಡು ನೀನು\nಆತ್ಮದ ಸತ್ಯವೇ ಬದುಕಿನ ಅಂತಿಮ ಗುರಿಯು\nಆತ್ಮದ ಅನ್ವೇಷಣೆ ನಿನ್ನೊಳಗೆ ಕಾಣೋ ಧೀರ",
+      "author": "D.V. Gundappa",
+      "authorId": 3,
+      "category": "Devotion",
+      "imageUrl": "https://images.unsplash.com/photo-1499209974431-9dac3adaf471?auto=format&fit=crop&w=800",
+      "bhavartha": "Searching for divinity and peace within oneself instead of in the external world.",
+      "wordMeanings": {"ಅನ್ವೇಷಣೆ": "Search", "ಮಾಯೆ": "Illusion"}
+    },
+    {
+      "id": 50,
+      "title": "Kagga - Nature",
+      "content": "ಪ್ರಕೃತಿಯೇ ನಿನಗೆ ಜ್ಞಾನದ ಪಾಠವನು ಕಲಿಸಲಿ\nಮರಗಿಡ ಬಳ್ಳಿಗಳಲಿ ದೇವನ ನೋಟವನು ಕಾಣೋ\nಹಸಿರ ಸಿರಿಯಲಿ ಶಾಂತಿಯ ಮಂತ್ರವು ಮೊಳಗಲಿ ಸದಾ\nನದಿಯ ನಾದದಲಿ ಲೋಕದ ತತ್ವವು ಅಡಗಿದೆ ಮೆಲ್ಲಗೆ\n\nವಿಶ್ವವೇ ಒಂದು ಪವಿತ್ರ ದೇಗುಲ ನಿನಗೆ ತಿಳಿದರೆ\nಪ್ರತಿ ಜೀವಿಗೂ ಮಮತೆಯನು ತೋರಿಸು ಗೆಳೆಯ\nಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯದಿ ಬದುಕಿನ ಸಾರವನ್ನರಿ\nಪ್ರಕೃತಿಯೇ ನಿನಗೆ ಜ್ಞಾನದ ಪಾಠವನು ಕಲಿಸಲಿ",
+      "author": "D.V. Gundappa",
+      "authorId": 3,
+      "category": "Nature",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800",
+      "bhavartha": "Observing nature as a divine teacher that reveals the ultimate truths of life.",
+      "wordMeanings": {"ಬಳ್ಳಿ": "Creeper", "ದೇಗುಲ": "Temple"}
+    },
+    {
+      "id": 51,
+      "title": "Kagga - Life Journey",
+      "content": "ಬದುಕಿನ ಹಾದಿಯಲಿ ಸೋಲು ಗೆಲುವು ಸಹಜವಲ್ಲವೇ\nಎರಡನು ಸಮವಾಗಿ ಸ್ವೀಕರಿಸು ನೀನು ಧೀರನಾಗಿ\nಬಂದದ್ದೆಲ್ಲವೂ ಒಳಿತಿಗೇ ಎಂದು ನಂಬು ಸದಾ ಕಾಲ\nನಂಬಿಕೆಯ ಹಣತೆಯ ಹಚ್ಚುತಲಿರು ನಿನ್ನ ಎದೆಯಲಿ\n\nನೆಮ್ಮದಿಯೇ ನಿನ್ನ ಜೀವನದ ಸಾರವಾಗಲಿ ಎಂದಿಗೂ\nಪರರ ಸುಖದಿ ನಿನ್ನ ನಗೆಯನು ಕಾಣೋ ಗೆಳೆಯ\nಪ್ರಾಮಾಣಿಕತೆಯ ಪಥದಿ ಸಾಗಲಿ ನಿನ್ನ ಪಯಣವು\nಬದುಕಿನ ಹಾದಿಯಲಿ ಸೋಲು ಗೆಲುವು ಸಹಜವಲ್ಲವೇ",
+      "author": "D.V. Gundappa",
+      "authorId": 3,
+      "category": "Motivation",
+      "imageUrl": "https://images.unsplash.com/photo-1469571480357-0a8a01abc187?auto=format&fit=crop&w=800",
+      "bhavartha": "Accepting success and failure with equal calm and living a life of peace and integrity.",
+      "wordMeanings": {"ಸಾರ": "Essence", "ನೆಮ್ಮದಿ": "Peace"}
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "question": "Who was the first Kannada writer to receive the Jnanpith Award?",
+      "options": ["Kuvempu", "D.R. Bendre", "D.V. Gundappa", "Masti Venkatesha Iyengar"],
+      "correctAnswerIndex": 0,
+      "explanation": "Kuvempu was the first Kannada writer to be decorated with the Jnanpith Award in 1967."
+    },
+    {
+      "id": 2,
+      "question": "Which title was given to K.S. Nissar Ahmed?",
+      "options": ["Varakavi", "Rashtrakavi", "Nityotsava Kavi", "PuTiNa"],
+      "correctAnswerIndex": 2,
+      "explanation": "K.S. Nissar Ahmed is famous for his poem 'Nityotsava' and is known as Nityotsava Kavi."
+    },
+    {
+      "id": 3,
+      "question": "Who wrote 'Mankuthimmana Kagga'?",
+      "options": ["Kuvempu", "D.V. Gundappa", "B.M. Shri", "Masti"],
+      "correctAnswerIndex": 1,
+      "explanation": "D.V. Gundappa (DVG) wrote the philosophical masterpiece Mankuthimmana Kagga."
+    },
+    {
+      "id": 4,
+      "question": "What is the pen name of D.R. Bendre?",
+      "options": ["Kuvempu", "Ambikatanayadatta", "DVG", "PuTiNa"],
+      "correctAnswerIndex": 1,
+      "explanation": "D.R. Bendre's pen name is Ambikatanayadatta."
+    },
+    {
+      "id": 5,
+      "question": "Which poet is known as 'The Property of Kannada'?",
+      "options": ["Masti Venkatesha Iyengar", "B.M. Shri", "Kuvempu", "Bendre"],
+      "correctAnswerIndex": 0,
+      "explanation": "Masti Venkatesha Iyengar is fondly called 'Kannadada Aasti'."
+    },
+    {
+      "id": 6,
+      "question": "Who authored 'English Geethagalu'?",
+      "options": ["B.M. Srikantaiah", "G.S. Shivarudrappa", "Kuvempu", "Adiga"],
+      "correctAnswerIndex": 0,
+      "explanation": "B.M. Srikantaiah revolutionized Kannada poetry with his 'English Geethagalu'."
+    },
+    {
+      "id": 7,
+      "question": "Which poet was the pioneer of the Navya movement?",
+      "options": ["DVG", "Gopalakrishna Adiga", "Bendre", "PuTiNa"],
+      "correctAnswerIndex": 1,
+      "explanation": "Gopalakrishna Adiga is the pioneer of the Navya (Modern) movement."
+    },
+    {
+      "id": 8,
+      "question": "Who won the Jnanpith Award for 'Naaku Tanti'?",
+      "options": ["Kuvempu", "D.R. Bendre", "Masti", "Kambara"],
+      "correctAnswerIndex": 1,
+      "explanation": "D.R. Bendre was awarded the Jnanpith Award for his collection 'Naaku Tanti'."
+    },
+    {
+      "id": 9,
+      "question": "Who is known as PuTiNa?",
+      "options": ["P.T. Narasimhachar", "K.S. Nissar Ahmed", "D.V. Gundappa", "B.M. Shri"],
+      "correctAnswerIndex": 0,
+      "explanation": "P.T. Narasimhachar is famously known by his pen name PuTiNa."
+    },
+    {
+      "id": 10,
+      "question": "Who wrote 'Sri Ramayana Darshanam'?",
+      "options": ["DVG", "Kuvempu", "Bendre", "Masti"],
+      "correctAnswerIndex": 1,
+      "explanation": "Kuvempu wrote the epic 'Sri Ramayana Darshanam'."
+    }
+  ]
+}
